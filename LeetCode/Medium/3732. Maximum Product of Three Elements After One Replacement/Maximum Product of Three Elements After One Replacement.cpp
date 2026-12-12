@@ -6,15 +6,9 @@ public:
         long long mx2 = -1e9;
 
         for (auto it = nums.begin(); it != nums.end(); it++) {
-            int v = abs(*it);
-            if (v > mx2) {
-                if (v > mx1) {
-                    mx2 = mx1;
-                    mx1 = v;
-                } else {
-                    mx2 = v;
-                }
-            }
+            long long v = abs(*it);
+            mx2 = max(mx2, min(mx1, v));
+            mx1 = max(mx1, v);
         }
 
         return 100000LL * mx1 * mx2;
