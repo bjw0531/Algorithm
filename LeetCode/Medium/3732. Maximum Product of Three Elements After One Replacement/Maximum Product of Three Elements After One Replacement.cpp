@@ -1,12 +1,22 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
+
+        long long mx1 = -1e9;
+        long long mx2 = -1e9;
+
         for (auto it = nums.begin(); it != nums.end(); it++) {
-            *it = abs(*it);
+            int v = abs(*it);
+            if (v > mx2) {
+                if (v > mx1) {
+                    mx2 = mx1;
+                    mx1 = v;
+                } else {
+                    mx2 = v;
+                }
+            }
         }
 
-        sort(nums.rbegin(), nums.rend());
-
-        return 100000LL * nums[0] * nums[1];
+        return 100000LL * mx1 * mx2;
     }
 };
