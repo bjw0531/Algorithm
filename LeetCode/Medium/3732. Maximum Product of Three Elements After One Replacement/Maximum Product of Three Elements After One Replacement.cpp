@@ -6,7 +6,7 @@ public:
         long long mx2 = -1e9;
 
         for (auto it = nums.begin(); it != nums.end(); it++) {
-            int v = abs(*it);
+            int v = (*it < 0) ? -(*it) : *it;
             if (v > mx2) {
                 if (v > mx1) {
                     mx2 = mx1;
