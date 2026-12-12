@@ -18,16 +18,4 @@ public:
         }
         return 100000LL * mx1 * mx2;
     }
-
-    // for (auto it = nums.begin(); it != nums.end(); it++) {
-    //     int v = abs(*it);
-    //     if (v > mx2) {
-    //         if (v > mx1) {
-    //             mx2 = mx1;
-    //             mx1 = v;
-    //         } else {
-    //             mx2 = v;
-    //         }
-    //     }
-    // }
 };
