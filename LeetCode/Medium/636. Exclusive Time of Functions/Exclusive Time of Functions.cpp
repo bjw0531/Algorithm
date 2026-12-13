@@ -30,7 +30,8 @@ public:
             int timestamp = stoi(time);
 
             // key
-            if(type == "end")   timestamp++;
+            if (type == "end")
+                timestamp++;
 
             if (type == "start") {
                 if (!st.empty()) {
