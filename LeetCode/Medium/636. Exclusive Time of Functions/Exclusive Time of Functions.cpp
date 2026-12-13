@@ -38,13 +38,12 @@ public:
                     cnt[st.top().first] += timestamp - t;
                 }
                 st.push({funcId, timestamp});
-                t = timestamp;
             } else if (type == "end") {
                 // it means most recent one closing
                 cnt[st.top().first] += timestamp - t;
-                t = timestamp;
                 st.pop();
             }
+            t = timestamp;
             i++;
         }
 
