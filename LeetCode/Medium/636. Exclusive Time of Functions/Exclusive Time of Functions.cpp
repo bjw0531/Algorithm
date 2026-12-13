@@ -8,9 +8,6 @@ public:
         vector<int> cnt;
         cnt.resize(n);
 
-        vector<int> tm;
-        tm.resize(n);
-
         int i = 0;
         int t = 0;
         while (1) {
@@ -35,18 +32,16 @@ public:
 
             if (type == "start") {
                 if (!st.empty()) {
-                    int a = st.top().first;
-                    cnt[a] = cnt[a] + timestamp - t;
+                    cnt[st.top().first] += timestamp - t;
                 }
                 st.push({funcId, timestamp});
             } else if (type == "end") {
                 // it means most recent one closing
-                int a = st.top().first;
-                cnt[a] = cnt[a] + timestamp - t;
+                cnt[st.top().first] += timestamp - t;
                 st.pop();
             }
             t = timestamp;
-            i++;
+            ++i;
         }
 
         return cnt;
