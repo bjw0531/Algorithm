@@ -31,16 +31,18 @@ public:
 
             // key
             if (type == "end")
-                timestamp++;
+                ++timestamp;
 
             if (type == "start") {
                 if (!st.empty()) {
-                    cnt[st.top().first] += timestamp - t;
+                    int a = st.top().first;
+                    cnt[a] = cnt[a] + timestamp - t;
                 }
                 st.push({funcId, timestamp});
             } else if (type == "end") {
                 // it means most recent one closing
-                cnt[st.top().first] += timestamp - t;
+                int a = st.top().first;
+                cnt[a] = cnt[a] + timestamp - t;
                 st.pop();
             }
             t = timestamp;
