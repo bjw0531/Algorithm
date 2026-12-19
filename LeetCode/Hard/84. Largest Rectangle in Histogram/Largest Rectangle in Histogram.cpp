@@ -32,12 +32,6 @@ public:
             st.push(i);
         }
 
-        for (auto i : lbound)
-            cout << i << " ";
-        cout << endl;
-        for (auto i : rbound)
-            cout << i << " ";
-
         int maxsize = 0;
 
         // 각 막대에 대하여
