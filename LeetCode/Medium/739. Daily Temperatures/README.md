@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 102.5 MB (Beats 97.24%), 시간: 31 ms (Beats 22.62%), 언어: C++
+메모리: 102.6 MB (Beats 92.25%), 시간: 20 ms (Beats 78.97%), 언어: C++
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Stack, Monotonic Stack
 
 ### 제출 일자
 
-2026년 12월 19일 22:52:43
+2026년 12월 19일 22:55:13
 
 > 출처: LeetCode, https://leetcode.com/
