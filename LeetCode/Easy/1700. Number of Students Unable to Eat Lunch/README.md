@@ -12,6 +12,6 @@ Array, Stack, Queue, Simulation
 
 ### 제출 일자
 
-2026년 12월 20일 22:33:46
+2026년 12월 20일 22:40:43
 
 > 출처: LeetCode, https://leetcode.com/
