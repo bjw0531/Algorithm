@@ -14,17 +14,13 @@ public:
 
         sort(arr, arr + 26);
 
-        for (int i = 0; i < 26; i++) {
-            cout << arr[i] << ' ';
-        }
-
         int cnt = 0;
         int removable = distinct - k;
         for (int i = 0; i < 26; i++) {
-            if(removable <= 0)  break;
+            if (removable <= 0)
+                break;
 
-            if (arr[i])
-            {
+            if (arr[i]) {
                 removable--;
                 cnt += arr[i];
             }

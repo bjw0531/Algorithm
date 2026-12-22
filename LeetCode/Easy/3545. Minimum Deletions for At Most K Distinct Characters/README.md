@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 9.2 MB (Beats 60.35%), 시간: 64 ms (Beats 7.05%), 언어: C++
+메모리: 9.3 MB (Beats 60.35%), 시간: 1 ms (Beats 80.18%), 언어: C++
 
 ### 분류
 
@@ -12,6 +12,6 @@ Hash Table, String, Greedy, Sorting, Counting
 
 ### 제출 일자
 
-2026년 12월 22일 22:21:33
+2026년 12월 22일 22:21:51
 
 > 출처: LeetCode, https://leetcode.com/
