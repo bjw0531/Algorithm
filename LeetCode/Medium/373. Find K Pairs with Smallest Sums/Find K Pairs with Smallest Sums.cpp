@@ -11,7 +11,11 @@ public:
                        greater<>>
             pq;
 
-        for (int i = 0; i < min(k, (int)nums1.size()); i++) {
+        int nums1s = nums1.size();
+        int nums2s = nums2.size();
+        int minimum = min(k, nums1s);
+
+        for (int i = 0; i < minimum; i++) {
             pq.push({nums1[i] + nums2[0], i, 0});
         }
 
@@ -21,7 +25,7 @@ public:
             v[i].push_back(nums2[y]);
             pq.pop();
 
-            if(y + 1 < nums2.size())
+            if(y + 1 < nums2s)
                 pq.push({nums1[x] + nums2[y+1], x, y+1});
         }
 
